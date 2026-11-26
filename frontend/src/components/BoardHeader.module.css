@@ -1,0 +1,12 @@
+.select {
+  min-width: 0;
+  max-width: 260px;
+  font-weight: 500;
+}
+
+.actions {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}

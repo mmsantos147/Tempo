@@ -1,0 +1,54 @@
+# Compiled class file
+*.class
+
+# Log file
+*.log
+
+# BlueJ files
+*.ctxt
+
+# Mobile Tools for Java (J2ME)
+.mtj.tmp/
+
+# Package Files #
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
+hs_err_pid*
+replay_pid*
+
+# Maven
+target/
+
+# Node / Vite
+node_modules/
+dist/
+*.local
+
+# IDEs e sistema
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# Variáveis de ambiente
+.env
+
+# Claude Code
+CLAUDE.md
+.claude/
+
+# Standalone deploy (Coolify only needs docker-compose.coolify.yml, nginx/Dockerfile.coolify and nginx/tempo-coolify.conf)
+deploy/.env.example
+deploy/docker-compose.yml
+deploy/certbot/
+deploy/nginx/Dockerfile
+deploy/nginx/tempo.conf.template
+deploy/nginx/tempo-tls.sh
+deploy/nginx/40-tempo-tls.sh
